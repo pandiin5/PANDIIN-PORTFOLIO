@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janallan D. Pandiin | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Mao ni ang Navigation -->
+    <nav>
+        <div class="logo">IT-32 PORTFOLIO</div>
+        <ul>
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Mao ni ang Sections -->
+    <section id="home" class="section">
+        <h1>Hello, I'm <span>Janallan D. Pandiin</span></h1>
+        <p>Aspiring Web & System Developer</p>
+        <button onclick="scrollToSection('contact')">Contact Me</button>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am a student and aspiring developer interested in web development,
+            system design, and building practical applications that solve real-world problems.
+        </p>
+    </section>
+
+    <section id="skills" class="section gray">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>Django</span>
+            <span>MySQL</span>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="card">Community Safety App</div>
+            <div class="card">Resident Tracking System</div>
+            <div class="card">Mini E-commerce System</div>
+        </div>
+    </section>
+
+<section id="contact" class="section gray">
+    <h2>Contact</h2>
+
+    <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="formStatus"></p>
+    </form>
+</section>
+
+    <footer>
+        <p>© 2026 Janallan D. Pandiin</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
